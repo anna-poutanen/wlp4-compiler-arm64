@@ -1,0 +1,13 @@
+# macOS folder metadata
+.DS_Store
+
+# programs built by make
+wlp4scan
+wlp4parse
+wlp4type
+wlp4gen
+
+# compiler output
+*.asm
+*.com
+*.bin

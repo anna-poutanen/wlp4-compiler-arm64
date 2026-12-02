@@ -1,0 +1,19 @@
+// adds up an array with a helper procedure, stores the total in memory
+// from new, prints it, then frees the memory
+long sum(long* a, long n) {
+  long total = 0;
+  while (n > 0) {
+    n = n - 1;
+    total = total + *(a + n);
+  }
+  return total;
+}
+
+long wain(long* array, long length) {
+  long* copy = NULL;
+  copy = new long[length];
+  *copy = sum(array, length);
+  println(*copy);
+  delete [] copy;
+  return 0;
+}
